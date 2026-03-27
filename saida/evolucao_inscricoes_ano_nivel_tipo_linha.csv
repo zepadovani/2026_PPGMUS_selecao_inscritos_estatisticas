@@ -1,0 +1,96 @@
+ano,nivel,tipo,linha_sigla,linha_nome,qtd_candidatos
+2019,Doutorado,AC,MC,Música e Cultura,17
+2019,Doutorado,AC,PAC,Processos Analíticos e Criativos,6
+2019,Doutorado,AC,PM,Performance Musical,7
+2019,Doutorado,AC,SO,Sonologia,1
+2019,Doutorado,COTAS,EM,Educação Musical,2
+2019,Doutorado,COTAS,MC,Música e Cultura,1
+2019,Mestrado,AC,EM,Educação Musical,11
+2019,Mestrado,AC,MC,Música e Cultura,2
+2019,Mestrado,AC,PAC,Processos Analíticos e Criativos,8
+2019,Mestrado,AC,PM,Performance Musical,8
+2019,Mestrado,COTAS,EM,Educação Musical,2
+2019,Mestrado,COTAS,MC,Música e Cultura,1
+2020,Doutorado,AC,EM,Educação Musical,6
+2020,Doutorado,AC,MC,Música e Cultura,4
+2020,Doutorado,AC,PM,Performance Musical,14
+2020,Doutorado,AC,SO,Sonologia,6
+2020,Doutorado,COTAS,EM,Educação Musical,2
+2020,Doutorado,COTAS,MC,Música e Cultura,1
+2020,Doutorado,COTAS,PM,Performance Musical,1
+2020,Doutorado,COTAS,SO,Sonologia,1
+2020,Mestrado,AC,EM,Educação Musical,5
+2020,Mestrado,AC,MC,Música e Cultura,4
+2020,Mestrado,AC,PM,Performance Musical,15
+2020,Mestrado,AC,SO,Sonologia,2
+2020,Mestrado,COTAS,EM,Educação Musical,1
+2020,Mestrado,COTAS,PM,Performance Musical,4
+2021,Doutorado,AC,EM,Educação Musical,10
+2021,Doutorado,AC,MC,Música e Cultura,5
+2021,Doutorado,AC,PAC,Processos Analíticos e Criativos,4
+2021,Doutorado,AC,PM,Performance Musical,18
+2021,Doutorado,COTAS,MC,Música e Cultura,3
+2021,Doutorado,COTAS,PM,Performance Musical,3
+2021,Mestrado,AC,EM,Educação Musical,34
+2021,Mestrado,AC,MC,Música e Cultura,7
+2021,Mestrado,AC,PAC,Processos Analíticos e Criativos,4
+2021,Mestrado,AC,PM,Performance Musical,9
+2021,Mestrado,COTAS,EM,Educação Musical,3
+2021,Mestrado,COTAS,MC,Música e Cultura,1
+2021,Mestrado,COTAS,PM,Performance Musical,2
+2022,Doutorado,AC,MC,Música e Cultura,4
+2022,Doutorado,AC,PM,Performance Musical,18
+2022,Doutorado,COTAS,MC,Música e Cultura,2
+2022,Mestrado,AC,EM,Educação Musical,9
+2022,Mestrado,AC,MC,Música e Cultura,5
+2022,Mestrado,AC,PAC,Processos Analíticos e Criativos,7
+2022,Mestrado,AC,PM,Performance Musical,12
+2022,Mestrado,COTAS,MC,Música e Cultura,1
+2023,Doutorado,AC,EM,Educação Musical,18
+2023,Doutorado,AC,MC,Música e Cultura,13
+2023,Doutorado,AC,PAC,Processos Analíticos e Criativos,7
+2023,Doutorado,AC,PM,Performance Musical,6
+2023,Doutorado,COTAS,EM,Educação Musical,4
+2023,Doutorado,COTAS,MC,Música e Cultura,1
+2023,Doutorado,COTAS,PM,Performance Musical,1
+2023,Doutorado,COTAS,SO,Sonologia,1
+2023,Mestrado,AC,EM,Educação Musical,7
+2023,Mestrado,AC,PAC,Processos Analíticos e Criativos,2
+2023,Mestrado,AC,PM,Performance Musical,14
+2023,Mestrado,COTAS,EM,Educação Musical,3
+2023,Mestrado,COTAS,MC,Música e Cultura,1
+2024,Doutorado,AC,EM,Educação Musical,12
+2024,Doutorado,AC,MC,Música e Cultura,6
+2024,Doutorado,AC,MT,Musicoterapia,3
+2024,Doutorado,AC,PAC,Processos Analíticos e Criativos,2
+2024,Doutorado,AC,PM,Performance Musical,8
+2024,Doutorado,COTAS,EM,Educação Musical,2
+2024,Doutorado,COTAS,MC,Música e Cultura,2
+2024,Doutorado,COTAS,PAC,Processos Analíticos e Criativos,2
+2024,Mestrado,AC,EM,Educação Musical,14
+2024,Mestrado,AC,MC,Música e Cultura,5
+2024,Mestrado,AC,MT,Musicoterapia,5
+2024,Mestrado,AC,PAC,Processos Analíticos e Criativos,6
+2024,Mestrado,AC,PM,Performance Musical,5
+2024,Mestrado,COTAS,EM,Educação Musical,2
+2024,Mestrado,COTAS,MT,Musicoterapia,2
+2024,Mestrado,COTAS,PM,Performance Musical,1
+2026,Doutorado,AC,EM,Educação Musical,13
+2026,Doutorado,AC,MC,Música e Cultura,5
+2026,Doutorado,AC,MT,Musicoterapia,3
+2026,Doutorado,AC,PAC,Processos Analíticos e Criativos,7
+2026,Doutorado,AC,PM,Performance Musical,12
+2026,Doutorado,COTAS,EM,Educação Musical,2
+2026,Doutorado,COTAS,MC,Música e Cultura,1
+2026,Doutorado,COTAS,PAC,Processos Analíticos e Criativos,1
+2026,Doutorado,COTAS,PM,Performance Musical,2
+2026,Mestrado,AC,EM,Educação Musical,10
+2026,Mestrado,AC,MC,Música e Cultura,4
+2026,Mestrado,AC,MT,Musicoterapia,5
+2026,Mestrado,AC,PAC,Processos Analíticos e Criativos,4
+2026,Mestrado,AC,PM,Performance Musical,22
+2026,Mestrado,AC,SO,Sonologia,7
+2026,Mestrado,COTAS,MC,Música e Cultura,3
+2026,Mestrado,COTAS,MT,Musicoterapia,2
+2026,Mestrado,COTAS,PM,Performance Musical,8
+2026,Mestrado,COTAS,SO,Sonologia,2
